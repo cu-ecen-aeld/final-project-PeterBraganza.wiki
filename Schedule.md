@@ -1,7 +1,7 @@
 | Target Milestone    | Status | Owner            | Issue Link       |
 | ---------------- | ----------------------- | ---------------- | ---------------- |
 | Sprint 1 | ❌  |   Peter      | [I2C Driver](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/3#issue-1437577185) |
-| Sprint 1 | ❌  |   Surya    | Link 2 |
+| Sprint 1 | ❌  |   Surya    | [UART Driver](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/1#issue-1437574874) |
 |Sprint 1 | ❌  |   Sona    | [Buildroot Environment Setup](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/2#issue-1437575763) |
 
 
