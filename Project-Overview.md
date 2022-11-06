@@ -4,7 +4,7 @@ For our AESD final project, we have decided to build a client-server modeled sys
 ![image](https://user-images.githubusercontent.com/16706588/200200798-3ad8e5f2-6a55-49d1-95cc-62f63f54b84b.png)
 
 # Target Build System
-For this project, we plan on using Buildroot for kernel development
+For this project, we plan on using Buildroot to develop the Image which will run on target device 
 
 # Hardware Platform
 The hardware component of our project consists of two beaglebone boards and two sensors. As we will be making two drivers, I2C and UART we will be using documentation listed in the [Supported Hardware ](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Beagle-Bone-Black-Devicetree-Hardware-Support) link. This link has resources for both I2C and UART driver development.
