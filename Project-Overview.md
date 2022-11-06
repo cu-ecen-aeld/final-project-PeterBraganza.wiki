@@ -1,6 +1,8 @@
 # Overview
 For our AESD final project, we have decided to build a client-server modeled system that sends data collected from the server and sends it to the client for data logging purposes. The client and server will be Beaglebone boards. On the server side, we will have a GPS sensor and __ sensor which will use UART and I2C communication respectively. We will target to develop drivers for both UART and I2C. Additionally, we will be transferring data from the server to the client using sockets or UART communication. 
 
+![image](https://user-images.githubusercontent.com/16706588/200200798-3ad8e5f2-6a55-49d1-95cc-62f63f54b84b.png)
+
 # Target Build System
 For this project, we plan on using Buildroot for kernel development
 
