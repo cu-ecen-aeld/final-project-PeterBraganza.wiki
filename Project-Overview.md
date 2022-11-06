@@ -30,9 +30,9 @@ We request X additional repositories for application Y and Z.
 
 # Group Overview
 ## Team project members:
-Peter Braganza: Driver dev
-Surya Teja: Driver Dev
-Sona Subair: socket dev and application layer code
+Peter Braganza: Driver dev<br>
+Surya Teja: Driver Dev<br>
+Sona Subair: socket dev and application layer code<br>
 
 # Schedule Page
 [Project Schedule](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/wiki/Schedule)
