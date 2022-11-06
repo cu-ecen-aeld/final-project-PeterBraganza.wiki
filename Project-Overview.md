@@ -33,4 +33,4 @@ Surya Teja: Driver Dev
 Sona Subair: socket dev and application layer code
 
 # Schedule Page
-
+[Project Schedule](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/wiki/Schedule)
