@@ -6,7 +6,7 @@
 
 
 # Status Icons
-❌ Not started (Issue should include DoD)
-✔️ Complete (Issue should contain detail about implementation, DoD in description should be up to date)
-➕ In Progress (Issue have up to date DoD, should contain detail about status)
-🔴 Blocked (Issue should include DoD and contain link to blocker)
+❌ Not started (Issue should include DoD) <br><br>
+✔️ Complete (Issue should contain detail about implementation, DoD in description should be up to date)<br><br>
+➕ In Progress (Issue have up to date DoD, should contain detail about status)<br><br>
+🔴 Blocked (Issue should include DoD and contain link to blocker)<br><br>
