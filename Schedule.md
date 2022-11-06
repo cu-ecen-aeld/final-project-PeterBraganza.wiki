@@ -2,7 +2,7 @@
 | ---------------- | ----------------------- | ---------------- | ---------------- |
 | Sprint 1 | ❌  |   Peter      | Link 1 |
 | Sprint 1 | ❌  |   Surya    | Link 2 |
-|Sprint 1 | ❌  |   Sona    | link 3 |
+|Sprint 1 | ❌  |   Sona    | [Buildroot Environment Setup](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/2#issue-1437575763) |
 
 
 # Status Icons
