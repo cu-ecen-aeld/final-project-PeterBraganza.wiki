@@ -20,7 +20,7 @@ We will be using the buildroot base assignments to get started working on cross-
 The two main components will be the addition of two drivers for sensor communication. Additionally, our cross-compiled code will run on a target system other than that on which it is being developed.
 
 # Shared Material
-As of now, we do not indent on using any previous student's code. But, incase that changes we will update this point.
+As of now, we do not intent on using any previous student's code. But, incase that changes we will update this point.
 
 # Source Code Organization
 Buildroot Repository will be hosted at [Surya's repo](https://github.com/cu-ecen-aeld/final-project-suryakanteti)
