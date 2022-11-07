@@ -8,13 +8,14 @@ For this project, we plan on using Buildroot to develop the Image which will run
 
 # Project Goals
 * Buildroot Environment setup to run on beaglebone
-* GPS co-ordinates sent over LAN
+* Integrating GPS sensor with beaglebone
   * UART Driver in kernel space
   * GPS application layer code in user space
-* Accelerometer IMU values sent over LAN
+* Integrating Accelerometer sensor with beaglebone
   * I2C Driver in Kernel space
   * Accelerometer application layer code in user space
 * Both drivers should support multiple instances of devices
+* Socket code used to transfer GPS and Accelerometer values to client
 
 # Motivation
 This project can be used in car monitoring systems to get the GPS and accelerometer values of the moving vehicle. Additionally, it will give us experience with writing driver(I2C and UART) code that runs a hardware target embedded system. 
