@@ -4,10 +4,10 @@ For our AESD final project, we have decided to build a client-server-modeled sys
 ![image](https://user-images.githubusercontent.com/16706588/200206742-97375d0c-967f-4fa8-90d1-4bba2a18fd53.png)
 
 # Target Build System
-For this project, we plan on using Buildroot to develop the Image which will run on the target device 
+For this project, we plan on using Buildroot to develop the Image which will run on the target device. 
 
 # Project Goals
-* GPS co-ordinates send over LAN
+* GPS co-ordinates sent over LAN
   * UART Driver in kernel space
   * GPS application layer code in user space
 * Accelerometer IMU values sent over LAN
