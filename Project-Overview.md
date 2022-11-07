@@ -1,7 +1,7 @@
 # Overview
 For our AESD final project, we have decided to build a client-server-modeled system that sends data collected from the server and sends it to the client for data logging purposes. The client and server will be Beaglebone boards. On the server side, we will have a [SAM-M8Q](https://www.u-blox.com/en/product/sam-m8q-module) sensor and [MMA8452](https://www.sparkfun.com/products/retired/12756) sensor which will use UART and I2C communication respectively. We will target to develop drivers for both UART and I2C. These drivers will be general drivers which can be shared by multiple devices if possible. The remaining application code for GPS and Accelerometer will exist in user space. Additionally, we will be transferring data from the server to the client using socket over a LAN connection
 
-![image](https://user-images.githubusercontent.com/16706588/200203127-cbd22e2d-2d06-4052-b571-1fc86833f8db.png)
+![image](https://user-images.githubusercontent.com/16706588/200206742-97375d0c-967f-4fa8-90d1-4bba2a18fd53.png)
 
 # Target Build System
 For this project, we plan on using Buildroot to develop the Image which will run on the target device 
