@@ -1,5 +1,5 @@
 # Overview
-For our AESD final project, we have decided to build a client-server-modeled system that sends data collected from the server and sends it to the client for data logging purposes. The client and server will be Beaglebone boards. On the server side, we will have a [SAM-M8Q](https://www.u-blox.com/en/product/sam-m8q-module) sensor and [MMA8452](https://www.sparkfun.com/products/retired/12756) sensor which will use UART and I2C communication respectively. We will target to develop drivers for both UART and I2C. These drivers will be general drivers which can be shared by multiple devices if possible. The remaining application code for GPS and Accelerometer will exist in user space. Additionally, we will be transferring data from the server to the client using sockets or UART communication. 
+For our AESD final project, we have decided to build a client-server-modeled system that sends data collected from the server and sends it to the client for data logging purposes. The client and server will be Beaglebone boards. On the server side, we will have a [SAM-M8Q](https://www.u-blox.com/en/product/sam-m8q-module) sensor and [MMA8452](https://www.sparkfun.com/products/retired/12756) sensor which will use UART and I2C communication respectively. We will target to develop drivers for both UART and I2C. These drivers will be general drivers which can be shared by multiple devices if possible. The remaining application code for GPS and Accelerometer will exist in user space. Additionally, we will be transferring data from the server to the client using socket over a LAN connection
 
 ![image](https://user-images.githubusercontent.com/16706588/200203127-cbd22e2d-2d06-4052-b571-1fc86833f8db.png)
 
@@ -23,17 +23,15 @@ The two main components will be the addition of two drivers for sensor communica
 As of now, we do not indent on using any previous student's code. But, incase that changes we will update this point.
 
 # Source Code Organization
-Buildroot or Yocto Repository will be hosted at [TBD]
+Buildroot Repository will be hosted at [Surya's repo](https://github.com/cu-ecen-aeld/final-project-suryakanteti)
 
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+Driver code will be hosted at [Peter's Repo](https://github.com/cu-ecen-aeld/final-project-PeterBraganza.git)
 
 # Group Overview
 ## Team project members:
-Peter Braganza: Driver dev<br>
-Surya Teja: Driver Dev<br>
-Sona Subair: socket dev and application layer code<br>
+Peter Braganza: I2C Driver<br>
+Surya Teja: UART Driver<br>
+Sona Subair: Socket and Application layer code<br>
 
 # Schedule Page
 [Project Schedule](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/wiki/Schedule)
