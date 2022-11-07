@@ -55,7 +55,7 @@ Socket code and Application layer code are hosted at [Sona's Repo](https://githu
   * GPS Application layer code
 * Sona Subair (Sona.Subair@colorado.edu): 
   * Buildroot Environment setup for beaglebone
-  * Socket and Application layer code 
+  * Socket and Application layer code on Client and Server end
 
 # Schedule Page
 [Project Schedule](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/wiki/Schedule)
