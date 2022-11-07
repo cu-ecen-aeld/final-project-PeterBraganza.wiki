@@ -1,25 +1,26 @@
 # Overview
-For our AESD final project, we have decided to build a client-server modeled system that sends data collected from the server and sends it to the client for data logging purposes. The client and server will be Beaglebone boards. On the server side, we will have a GPS sensor and __ sensor which will use UART and I2C communication respectively. We will target to develop drivers for both UART and I2C. Additionally, we will be transferring data from the server to the client using sockets or UART communication. 
+For our AESD final project, we have decided to build a client-server-modeled system that sends data collected from the server and sends it to the client for data logging purposes. The client and server will be Beaglebone boards. On the server side, we will have a [SAM-M8Q](https://www.u-blox.com/en/product/sam-m8q-module) sensor and [MMA8452](https://www.sparkfun.com/products/retired/12756) sensor which will use UART and I2C communication respectively. We will target to develop drivers for both UART and I2C. These drivers will be general drivers which can be shared by multiple devices if possible. The remaining application code for GPS and Accelerometer will exist in user space. Additionally, we will be transferring data from the server to the client using sockets or UART communication. 
 
-![image](https://user-images.githubusercontent.com/16706588/200200798-3ad8e5f2-6a55-49d1-95cc-62f63f54b84b.png)
+![image](https://user-images.githubusercontent.com/16706588/200203127-cbd22e2d-2d06-4052-b571-1fc86833f8db.png)
 
 # Target Build System
-For this project, we plan on using Buildroot to develop the Image which will run on target device 
+For this project, we plan on using Buildroot to develop the Image which will run on the target device 
 
 # Hardware Platform
 The hardware component of our project consists of two beaglebone boards and two sensors. As we will be making two drivers, I2C and UART we will be using documentation listed in the [Supported Hardware ](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Beagle-Bone-Black-Devicetree-Hardware-Support) link. This link has resources for both I2C and UART driver development.
 
 # Open Source Projects Used
-Currently, we have not looked at open-source projects but will definitely add references to them when we use them.
+We will be using Buildroot. <br>
+Besides that, we have not looked at open-source projects but will definitely add references to them when we use them.
 
 # Previously Discussed Content
 We will be using the buildroot base assignments to get started working on cross-platform development. Also, we will be leveraging the socket code for our project. Both buildroot and the socket code will be modified as per our project requirements.
 
 # New Content
-The two main components will be the addition of two drivers for sensor communication. Additionally, our cross-compiled code will run on a target system other than that on which it is being development.
+The two main components will be the addition of two drivers for sensor communication. Additionally, our cross-compiled code will run on a target system other than that on which it is being developed.
 
 # Shared Material
-Not sure
+As of now, we do not indent on using any previous student's code. But, incase that changes we will update this point.
 
 # Source Code Organization
 Buildroot or Yocto Repository will be hosted at [TBD]
