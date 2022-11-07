@@ -7,12 +7,14 @@ For our AESD final project, we have decided to build a client-server-modeled sys
 For this project, we plan on using Buildroot to develop the Image which will run on the target device. 
 
 # Project Goals
+* Buildroot Environment setup to run on beaglebone
 * GPS co-ordinates sent over LAN
   * UART Driver in kernel space
   * GPS application layer code in user space
 * Accelerometer IMU values sent over LAN
   * I2C Driver in Kernel space
   * Accelerometer application layer code in user space
+* Both drivers should support multiple instances of devices
 
 # Motivation
 This project can be used in car monitoring systems to get the GPS and accelerometer values of the moving vehicle. Additionally, it will give us experience with writing driver(I2C and UART) code that runs a hardware target embedded system. 
