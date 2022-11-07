@@ -6,6 +6,11 @@ For our AESD final project, we have decided to build a client-server-modeled sys
 # Target Build System
 For this project, we plan on using Buildroot to develop the Image which will run on the target device 
 
+#Project Goals
+*GPS co-ordinates send over LAN
+ *UART Driver
+ *GPS application layer code
+
 # Motivation
 This project can be used in car monitoring systems to get the GPS and accelerometer values of the moving vehicle. Additionally, it will give us experience with writing driver(I2C and UART) code that runs a hardware target embedded system. 
 
