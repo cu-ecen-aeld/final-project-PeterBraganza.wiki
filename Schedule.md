@@ -1,11 +1,11 @@
 | Target Milestone    | Status | Owner            | Issue Link       |
 | ---------------- | ----------------------- | ---------------- | ---------------- |
 |Sprint 1 | ❌  |   Sona    | [Buildroot Environment Setup](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/2#issue-1437575763) |
+| Sprint 1 | ❌  |   Peter   | [I2C Application Layer code](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/5) |
+| Sprint 1 | ❌  |  Surya | [UART Application code](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/4) |
 | Sprint 1 | ❌  |   Peter   | [I2C Sample Driver](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/3#issue-1437577185) |
 | Sprint 1 | ❌  |   Surya    | [UART Sample Driver](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/1#issue-1437574874) |
-| Sprint 1 | ❌  |   Peter   | [I2C device Driver] |
-| Sprint 1 | ❌  |  Surya | [UART device Driver] |
-| Sprint 1 | ❌  |  Sona | [Socket] |
+| Sprint 1 | ❌  |  Sona | [Socket code modification](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/6) |
 
 
 
