@@ -48,14 +48,14 @@ Socket code and Application layer code are hosted at [Sona's Repo](https://githu
 # Group Overview
 ## Team project members
 Peter Braganza (Peter.Braganza@colorado.edu): 
-* I2C Driver
-* Accelerometer Application layer code
+  * I2C Driver
+  * Accelerometer Application layer code<br>
 Surya Kanteti (Venkata.Kanteti@colorado.edu):
-* UART Driver
-* GPS Application layer code
+  * UART Driver
+  * GPS Application layer code<br>
 Sona Subair (Sona.Subair@colorado.edu): 
-* Buildroot Environment setup for beaglebone
-* Socket and Application layer code 
+  * Buildroot Environment setup for beaglebone
+  * Socket and Application layer code 
 
 # Schedule Page
 [Project Schedule](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/wiki/Schedule)
