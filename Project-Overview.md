@@ -18,7 +18,7 @@ For this project, we plan on using Buildroot to develop the Image which will run
 * Socket code used to transfer GPS and Accelerometer values to client
 
 # Motivation
-This project can be used in car monitoring systems to get the GPS and accelerometer values of the moving vehicle. Additionally, it will give us experience with writing driver(I2C and UART) code that runs a hardware target embedded system. 
+This project can be used in car monitoring systems to get the GPS and accelerometer values of the moving vehicle. Additionally, it will give us experience with writing driver (I2C and UART) code that runs a hardware target embedded system. 
 
 # Hardware Platform
 The hardware component of our project consists of two beaglebone boards and two sensors. As we will be making two drivers, I2C and UART we will be using documentation listed in the [Supported Hardware ](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Beagle-Bone-Black-Devicetree-Hardware-Support) link. This link has resources for both I2C and UART driver development.
@@ -41,13 +41,19 @@ Buildroot Repository will be hosted at [Surya's repo](https://github.com/cu-ecen
 
 Driver code will be hosted at [Peter's Repo](https://github.com/cu-ecen-aeld/final-project-PeterBraganza.git)
 
-Socket code and Application layer code is hosted at [Sona's Repo](https://github.com/cu-ecen-aeld/final-project-Sona-Subair)
+Socket code and Application layer code are hosted at [Sona's Repo](https://github.com/cu-ecen-aeld/final-project-Sona-Subair)
 
 # Group Overview
-## Team project members:
-Peter Braganza (Peter.Braganza@colorado.edu): I2C Driver<br>
-Surya Teja (Venkata.Kanteti@colorado.edu): UART Driver<br>
-Sona Subair (Sona.Subair@colorado.edu): Socket and Application layer code<br>
+## Team project members
+Peter Braganza (Peter.Braganza@colorado.edu): 
+* I2C Driver
+* Accelerometer Application layer code
+Surya Kanteti (Venkata.Kanteti@colorado.edu):
+* UART Driver
+* GPS Application layer code
+Sona Subair (Sona.Subair@colorado.edu): 
+* Buildroot Environment setup for beaglebone
+* Socket and Application layer code 
 
 # Schedule Page
 [Project Schedule](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/wiki/Schedule)
