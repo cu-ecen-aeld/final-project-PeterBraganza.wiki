@@ -5,6 +5,7 @@
 | Sprint 1 | ❌  |   Surya    | [UART Sample Driver](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/1#issue-1437574874) |
 | Sprint 1 | ❌  |   Peter   | [I2C device Driver] |
 | Sprint 1 | ❌  |  Surya | [UART device Driver] |
+| Sprint 1 | ❌  |  Sona | [Socket] |
 
 
 
