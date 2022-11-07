@@ -31,7 +31,9 @@ Besides that, we have not looked at open-source projects but will definitely add
 We will be using the buildroot base assignments to get started working on cross-platform development. Also, we will be leveraging the socket code for our project. Both buildroot and the socket code will be modified as per our project requirements.
 
 # New Content
-The two main components will be the addition of two drivers for sensor communication. Additionally, our cross-compiled code will run on a target system other than that on which it is being developed.
+* I2C Driver
+* UART Driver
+* Use Buildroot to create cross-compiled code code which runs on Beaglebone 
 
 # Shared Material
 As of now, we do not intend on using any previous student's code. But, in case that changes we will update this point.
