@@ -25,7 +25,7 @@ The hardware component of our project consists of two beaglebone boards and two 
 
 # Open Source Projects Used
 We will be using Buildroot hosted at [https://github.com/cu-ecen-aeld/assignment-5-PeterBraganza.git](https://github.com/cu-ecen-aeld/assignment-5-PeterBraganza.git)<br>
-Buildroot repo: https://github.com/cu-ecen-aeld/final-project-PeterBraganza/wiki<br>
+Buildroot repo: https://git.busybox.net/buildroot/<br>
 Besides that, we have not looked at open-source projects but will definitely add references to them when we use them.
 
 # Previously Discussed Content
