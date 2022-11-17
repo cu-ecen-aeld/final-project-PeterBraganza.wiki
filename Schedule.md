@@ -10,6 +10,7 @@
 | Sprint 2 | ❌  |   Sona  | [I2C Sample Driver](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/3#issue-1437577185) |
 | Sprint 2 | ❌  |   Peter   | [UART Sample Driver](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/1#issue-1437574874) |
 | Sprint 2 | ❌  |  Sona | [Socket code modification](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/6) |
+| Sprint 2 | ❌  |  Sona | [Verify UART and I2C patches](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/11) |
 
 
 
