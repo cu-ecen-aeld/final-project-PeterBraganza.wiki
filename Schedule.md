@@ -3,7 +3,7 @@
 |Sprint 1 | ✔️  |   Sona    | [Buildroot Environment Setup Part 1](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/2#issue-1437575763) |
 |Sprint 1 | ✔️  |   Peter   | [Buildroot Environment Setup Part 2](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/8) |
 | Sprint 1 | ✔️  |  Surya   | [Sensor Integration with Hardware for GPS](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/7) |
-|Sprint 1 | ➕  |   Sona    | [Enable I2C and UART](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/10) |
+|Sprint 1 | ➕  |   Sona    | [Verifying I2C and UART Patch Implemented](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/10) |
 | Sprint 2 | ➕ |   Surya| [Buildroot image deployment check](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/9) |
 | Sprint 2 | ❌  |   Peter   | [I2C Application Layer code](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/5) |
 | Sprint 2 | ❌  |  Surya | [UART Application code](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/4) |
