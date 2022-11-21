@@ -5,14 +5,12 @@
 | Sprint 1 | ✔️  |  Surya   | [Sensor Integration with Hardware for GPS](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/7) |
 |Sprint 1 |  ✔️   |   Sona    | [Adding I2C and UART Patch](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/10) |
 | Sprint 2 | ✔️ |   Surya| [Buildroot image deployment check](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/9) |
-| Sprint 2 | ❌  |   Peter   | [I2C Application Layer code](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/5) |
 | Sprint 2 | ❌  |  Surya | [UART Application code](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/4) |
 | Sprint 2 | ❌  |   Sona  | [I2C Sample Driver](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/3#issue-1437577185) |
 | Sprint 2 | ✔️  |   Peter   | [UART Sample Driver](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/1#issue-1437574874) |
-| Sprint 2 | ❌  |  Sona | [Socket code modification](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/6) |
-| Sprint 2 | ❌  |  Sona | [Verify UART and I2C patches](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/11) |
-
-
+| Sprint 2 |  ✔️  |  Sona | [Verify UART and I2C patches](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/11) |
+| Sprint 3 | ➕  |   Peter   | [I2C Application Layer code](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/5) |
+| Sprint 3 | ❌  |  Sona | [Socket code modification](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/6) |
 
 # Status Icons
 ❌ Not started (Issue should include DoD) <br><br>
