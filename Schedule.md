@@ -11,7 +11,7 @@
 | Sprint 3 | ➕  |  Surya | [UART Application code](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/4) |
 | Sprint 3 | ➕  |   Peter   | [I2C Application Layer code](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/5) |
 | Sprint 3 | ❌  |  Sona | [Socket code modification](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/6) |
-| Sprint 3 | ❌  |  Surya | [UART and I2C code Integration](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/12) |
+| Sprint 3 | ❌  |  Surya | [UART and I2C code Integration with socket](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/12) |
 
 # Status Icons
 ❌ Not started (Issue should include DoD) <br><br>
