@@ -1,5 +1,5 @@
 # Overview
-For our AESD final project, we have decided to build a client-server-modeled system that sends data collected from the server and sends it to the client for data logging purposes. The client and server will be Beaglebone boards. On the server side, we will have a [SAM-M8Q](https://www.u-blox.com/en/product/sam-m8q-module) sensor and [MMA8452](https://www.sparkfun.com/products/retired/12756) sensor which will use UART and I2C communication respectively. We will target to develop drivers for both UART and I2C. These drivers will be general drivers which can be shared by multiple devices if possible. The remaining application code for GPS and Accelerometer will exist in user space. Additionally, we will be transferring data from the server to the client using socket over a LAN connection.
+For our AESD final project, we have decided to build a client-server-modeled system that sends data collected from the server and sends it to the client for data logging purposes. The client and server will be Beaglebone boards. On the server side, we will have a [Neo-6M](https://www.waveshare.com/w/upload/2/2c/NEO-6-DataSheet.pdf) sensor and [MMA8452](https://www.sparkfun.com/products/retired/12756) sensor which will use UART and I2C communication respectively. We will target to develop drivers for both UART and I2C. These drivers will be general drivers which can be shared by multiple devices if possible. The remaining application code for GPS and Accelerometer will exist in user space. Additionally, we will be transferring data from the server to the client using socket over a LAN connection.
 
 ![image](https://user-images.githubusercontent.com/16706588/200206742-97375d0c-967f-4fa8-90d1-4bba2a18fd53.png)
 
@@ -26,7 +26,7 @@ The hardware component of our project consists of two beaglebone boards and two 
 # Open Source Projects Used
 We will be using Buildroot hosted at [https://github.com/cu-ecen-aeld/assignment-5-PeterBraganza.git](https://github.com/cu-ecen-aeld/assignment-5-PeterBraganza.git)<br>
 Buildroot repo: https://git.busybox.net/buildroot/<br>
-Besides that, we have not looked at open-source projects but will definitely add references to them when we use them.
+For the UART Sample driver, we will be using a Minimalist UART driver found at this [Link ](https://gitlab.com/alexrhodes/uart-driver-hw)
 
 # Previously Discussed Content
 We will be using the buildroot base assignments to get started working on cross-platform development. Also, we will be leveraging the socket code for our project. Both buildroot and the socket code will be modified as per our project requirements.
@@ -34,28 +34,28 @@ We will be using the buildroot base assignments to get started working on cross-
 # New Content
 * I2C Driver
 * UART Driver
-* Use Buildroot to create cross-compiled code code which runs on Beaglebone 
+* Use Buildroot to create cross-compiled code which runs on Beaglebone 
 
 # Shared Material
 As of now, we do not intend on using any previous student's code. But, in case that changes we will update this point.
 
 # Source Code Organization
-Buildroot Repository will be hosted at [Surya's repo](https://github.com/cu-ecen-aeld/final-project-suryakanteti)
+Buildroot Repository will be hosted at [Sona's Repo](https://github.com/cu-ecen-aeld/final-project-Sona-Subair)
 
 Driver code will be hosted at [Peter's Repo](https://github.com/cu-ecen-aeld/final-project-PeterBraganza.git)
 
-Socket code and Application layer code are hosted at [Sona's Repo](https://github.com/cu-ecen-aeld/final-project-Sona-Subair)
+Socket code and Application layer code are hosted at [Surya's repo](https://github.com/cu-ecen-aeld/final-project-suryakanteti)
 
 # Group Overview
 ## Team project members
 * Peter Braganza (Peter.Braganza@colorado.edu): 
-  * I2C Driver
+  * UART Driver
   * Accelerometer Application layer code
 * Surya Kanteti (Venkata.Kanteti@colorado.edu):
-  * UART Driver
+  * Buildroot Environment setup for beaglebone
   * GPS Application layer code
 * Sona Subair (Sona.Subair@colorado.edu): 
-  * Buildroot Environment setup for beaglebone
+  * I2C Driver
   * Socket and Application layer code on Client and Server
 
 # Schedule Page
