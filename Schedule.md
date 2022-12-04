@@ -9,7 +9,7 @@
 | Sprint 2 |  ✔️  |  Sona | [Verify UART and I2C patches](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/11) |
 | Sprint 3 |  ➕ |   Sona  | [I2C Sample Driver](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/3#issue-1437577185) |
 | Sprint 3 | ➕  |  Surya | [UART Application code](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/4) |
-| Sprint 3 | ➕  |   Peter   | [I2C Application Layer code](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/5) |
+| Sprint 3 | ✔️  |   Peter   | [I2C Application Layer code](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/5) |
 | Sprint 3 | ❌  |  Sona | [Socket code modification](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/6) |
 | Sprint 3 | ❌  |  Surya | [UART and I2C code Integration with socket](https://github.com/cu-ecen-aeld/final-project-PeterBraganza/issues/12) |
 
