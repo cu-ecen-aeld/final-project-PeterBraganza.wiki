@@ -32,7 +32,6 @@ For the UART Sample driver, we will be using a Minimalist UART driver found at t
 We will be using the buildroot base assignments to get started working on cross-platform development. Also, we will be leveraging the socket code for our project. Both buildroot and the socket code will be modified as per our project requirements.
 
 # New Content
-* I2C Driver
 * UART Driver
 * Use Buildroot to create cross-compiled code which runs on Beaglebone 
 
