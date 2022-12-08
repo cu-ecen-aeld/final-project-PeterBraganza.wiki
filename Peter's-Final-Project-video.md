@@ -9,7 +9,6 @@ The video demonstrates:
 * Buildroot setup 
 * UART sample driver
 * I2C application code
-* socket communication via LAN connection
 
 # Challenges
 My most difficult challenge when implementing this project were:
