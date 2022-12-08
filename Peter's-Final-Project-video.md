@@ -9,6 +9,7 @@ The video demonstrates:
 * Buildroot setup 
 * UART sample driver
 * I2C application code
+* Functional Demo
 
 # Challenges
 My most difficult challenge when implementing this project were:
