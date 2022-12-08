@@ -2,7 +2,7 @@
 This page provides an overview of Peter's contribution to the AESD Final Project
 
 # Video Outline
-Video link
+Video [link](https://drive.google.com/file/d/1cGZ1fCvxB4U-bGusoT6XNVXjLBkfZ0hB/view?usp=sharing)
 
 The video demonstrates:
 * Project Overview
